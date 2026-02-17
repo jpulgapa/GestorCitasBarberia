@@ -1,0 +1,387 @@
+:root {
+  --bg-1: #f8f4ef;
+  --bg-2: #e8edf5;
+  --ink-1: #121212;
+  --ink-2: #4b5563;
+  --brand-1: #1f2937;
+  --brand-2: #d18b47;
+  --card: #ffffff;
+  --border: #e6e2dc;
+  --shadow: 0 18px 50px rgba(17, 24, 39, 0.12);
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap");
+
+body {
+  margin: 0;
+  color: var(--ink-1);
+  background:
+    radial-gradient(800px 320px at 8% 6%, rgba(209, 139, 71, 0.18), transparent 60%),
+    radial-gradient(900px 420px at 92% 12%, rgba(29, 78, 216, 0.12), transparent 55%),
+    linear-gradient(180deg, var(--bg-1), var(--bg-2));
+  min-height: 100vh;
+}
+
+h1, h2 {
+  font-family: "Fraunces", "Times New Roman", serif;
+  letter-spacing: 0.3px;
+}
+
+p {
+  color: var(--ink-2);
+}
+
+.authPage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.authCard {
+  width: 100%;
+  max-width: 460px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  animation: float-in 420ms ease-out;
+}
+
+.authForm {
+  display: grid;
+  gap: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.divider {
+  height: 1px;
+  background: var(--border);
+  margin: 18px 0;
+}
+
+.errorText {
+  color: #b42318;
+  margin: 0;
+}
+
+.successText {
+  color: #166534;
+  margin: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 28px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  animation: float-in 420ms ease-out;
+}
+
+.hero {
+  display: grid;
+  gap: 10px;
+  padding: 18px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(209, 139, 71, 0.16), rgba(31, 41, 55, 0.04));
+  border: 1px solid rgba(209, 139, 71, 0.2);
+  margin-bottom: 18px;
+}
+
+.heroBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(31, 41, 55, 0.08);
+  color: var(--brand-1);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.heroTitle {
+  margin: 0;
+  font-size: 30px;
+}
+
+.heroSub {
+  margin: 0;
+  max-width: 520px;
+}
+
+.heroRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(31, 41, 55, 0.12);
+  background: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.chipIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: rgba(209, 139, 71, 0.2);
+  color: #6b3d12;
+  font-size: 12px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 12px 16px;
+  align-items: center;
+  max-width: 520px;
+}
+
+.heroAuth {
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.pageHeader > div {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+input, select, button {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #cfd3dc;
+  font-size: 15px;
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 120ms ease;
+}
+
+button {
+  cursor: pointer;
+  background: var(--brand-1);
+  color: white;
+  border: none;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: rgba(209, 139, 71, 0.7);
+  box-shadow: 0 0 0 4px rgba(209, 139, 71, 0.2);
+}
+
+.slots {
+  margin-top: 16px;
+}
+
+.appointments {
+  margin-top: 20px;
+}
+
+.apptList {
+  display: grid;
+  gap: 10px;
+  max-width: 520px;
+}
+
+.apptRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 10px 20px rgba(17, 24, 39, 0.08);
+  animation: fade-up 300ms ease-out both;
+}
+
+.apptTitle {
+  font-weight: 600;
+}
+
+.apptTime {
+  color: var(--ink-2);
+  font-size: 13px;
+}
+
+.slotsHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  max-width: 520px;
+}
+
+
+.ghostBtn {
+  background: transparent;
+  color: var(--ink-1);
+  border: 1px solid #cfd3dc;
+}
+
+.ghostBtn:hover {
+  background: rgba(209, 139, 71, 0.12);
+}
+
+.slotGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+  gap: 8px;
+  max-width: 520px;
+}
+
+
+.slotBtn {
+  background: #f7efe6;
+  color: #6b3d12;
+  border: 1px solid rgba(209, 139, 71, 0.45);
+  padding: 8px 0;
+}
+
+.slotBtn:hover {
+  background: #f1e0cf;
+}
+
+.msg {
+  color: var(--ink-2);
+}
+
+@keyframes float-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    margin: 20px 12px;
+    padding: 20px;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .pageHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pageHeader > div {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .apptRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .authCard {
+    padding: 20px;
+  }
+
+  .heroTitle {
+    font-size: 24px;
+  }
+
+  .heroSub {
+    max-width: 100%;
+  }
+
+  .slotsHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .slotGrid {
+    grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  }
+
+  input,
+  select,
+  button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .authPage {
+    padding: 16px;
+  }
+
+  .container {
+    margin: 16px 10px;
+    padding: 16px;
+  }
+
+  .hero {
+    padding: 14px;
+  }
+
+  .heroTitle {
+    font-size: 22px;
+  }
+
+  .slotGrid {
+    grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+  }
+}
